@@ -29,7 +29,7 @@ Use SpeedHumanizer's own model whenever it is connected. Rewriting by hand is th
 
 ## Workflow
 
-1. Ask for (or infer) the audience and purpose if it changes the tone. Keep the user's language: the API supports English, Spanish, Portuguese, French, German and Indonesian; AI scores are English only.
+1. Ask for (or infer) the audience and purpose if it changes the tone. Keep the user's language: the API supports English, Spanish, Portuguese, French, German and Indonesian. For text that isn't in English, always pass its language (`language: "es"` in the MCP tools, `--language es` in the script; `es`, `pt`, `fr`, `de` or `id`), or the result may come back in English.
 2. Run `detect` first when SpeedHumanizer is connected, so you can report a before score.
 3. Humanize. The API accepts 30–2,500 words per call: split longer text at paragraph boundaries and send the parts in order. For Word files, use `humanize_document` (MCP) so formatting is kept.
 4. Check the output against the source: every number, name, date, quotation, citation and link must survive unchanged, and no sentence may change its meaning. The API report lists figures `kept`, `missing` and `added`; fix anything missing or added.

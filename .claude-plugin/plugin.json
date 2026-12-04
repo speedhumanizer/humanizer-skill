@@ -1,6 +1,6 @@
 {
   "name": "speedhumanizer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Rewrite AI-sounding text so it reads naturally and check it with an AI detector. Connect a SpeedHumanizer account to use its own rewriting model, or let Claude edit by hand.",
   "author": {
     "name": "SpeedHumanizer",
