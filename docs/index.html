@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Humanizer Skill for ChatGPT, Claude and Codex (Free)</title>
+<meta name="description" content="A free humanizer skill for ChatGPT, Claude and Codex. Copy one short text into ChatGPT on any plan, or install the skill with one command.">
+<link rel="canonical" href="https://speedhumanizer.github.io/humanizer-skill/">
+<meta property="og:title" content="Humanizer Skill for ChatGPT, Claude and Codex">
+<meta property="og:description" content="Copy one short text into ChatGPT, or install the skill with one command. Free and open source.">
+<meta property="og:url" content="https://speedhumanizer.github.io/humanizer-skill/">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#f7f7fb;--card:#fff;--ink:#1b1838;--text:#3b3858;--muted:#676583;--line:#e2e1ee;--brand:#4f46e5;--soft:#eef0ff}
+@media (prefers-color-scheme:dark){:root{--bg:#131126;--card:#1c1a33;--ink:#f3f2fb;--text:#cfcde2;--muted:#a3a0bf;--line:#34314f;--brand:#a5b4fc;--soft:#2a2850}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,footer{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+main{padding-top:4rem}
+h1,h2{color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.1rem,7vw,3.1rem);margin:0 0 1rem}
+h2{font-size:1.7rem;margin:3.5rem 0 1rem}
+h3{color:var(--ink);font-size:1.05rem;margin:1.75rem 0 .35rem}
+p{margin:0 0 1rem}
+a{color:var(--brand);text-underline-offset:3px}
+li{margin:.35rem 0}
+pre{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0;padding:1.1rem 1.25rem;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;color:var(--text)}
+#text{white-space:pre-wrap;overflow-wrap:anywhere}
+.cmd{overflow-x:auto}
+button{font:600 1rem system-ui,sans-serif;color:#fff;background:#4f46e5;border:0;border-radius:99px;padding:.75rem 1.5rem;margin:1rem 0;cursor:pointer}
+button:hover{background:#3730a3}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+blockquote{margin:0 0 1.25rem;padding:1rem 1.25rem;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.score{color:var(--ink);font-weight:600;margin-bottom:.4rem}
+footer{color:var(--muted);font-size:.95rem;padding-top:3.5rem;padding-bottom:3rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I upload a skill to ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "If you have a ChatGPT Business, Enterprise, Healthcare or Edu account and your workspace allows it, yes. Open Plugins, go to the Skills tab, choose Add, then Upload from your computer. On Free, Go, Plus and Pro, copy the text above instead."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The instructions and the skill are free and open source under the MIT license."}}, {"@type": "Question", "name": "Will it pass an AI detector?", "acceptedAnswer": {"@type": "Answer", "text": "Nobody can promise that. Detectors disagree with each other and change often. Read the rewrite, compare it with your draft, and follow the AI rules where you study or work."}}, {"@type": "Question", "name": "Can I change the rules?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it's plain text. Delete the lines you don't like and add your own. A sample of your own writing helps more than any rule."}}]}</script>
+</head>
+<body>
+<main>
+<h1>Humanizer skill for ChatGPT</h1>
+<p>For the lowest AI scores in our test, paste your draft into the <a href="https://speedhumanizer.ai/chatgpt-humanizer">SpeedHumanizer ChatGPT humanizer</a>, which uses our own model. To edit inside ChatGPT instead, copy this text. It works on every plan, including Free. There's a <a href="#claude">version for Claude and Codex</a> too.</p>
+<button type="button" id="copy">Copy for ChatGPT</button>
+<pre id="text">When I ask you to humanize text, or make it sound human or less like AI, rewrite it like this:
+- Keep my meaning and every name, number, date, quote, link and citation exactly as they are. Never add facts, examples, sources or experiences I didn&#x27;t give you.
+- Use plain words. Avoid delve, leverage, utilize, robust, seamless, pivotal, foster, landscape and similar inflated words.
+- Cut filler such as &quot;Furthermore&quot;, &quot;Moreover&quot;, &quot;It is important to note&quot; and &quot;In today&#x27;s fast-paced world&quot;.
+- Vary sentence length, and don&#x27;t give every paragraph the same shape.
+- Don&#x27;t force lists of three, &quot;not X but Y&quot; contrasts or a balancing &quot;however&quot;.
+- Cut hedging that adds nothing.
+- Use few dashes, little bold, and no headings on short text.
+- Skip openers like &quot;Certainly!&quot; and don&#x27;t end with a summary or a question.
+- Match my draft&#x27;s tone and keep about the same length.
+If a sentence is something nobody would say out loud, rewrite it.
+Reply with only the rewritten text. If it needs a detail only I know, say what&#x27;s missing in one line at the end.
+If I say AI help isn&#x27;t allowed for this text, don&#x27;t disguise it. Offer to help me improve my own writing instead.</pre>
+
+<h2>Where to paste it</h2>
+<ul>
+<li><strong>In a project:</strong> open the project's ••• menu, choose Project settings, and paste it into Instructions.</li>
+<li><strong>For every chat:</strong> open Settings → Personalization and paste it into Custom Instructions.</li>
+<li><strong>Just once:</strong> paste it at the start of a new chat.</li>
+</ul>
+<p>Then write “Humanize this:” and add your draft.</p>
+
+<h2 id="claude">Claude and Codex</h2>
+<p>Here you can install the full skill. <a href="https://github.com/speedhumanizer/humanizer-skill#connect-speedhumanizer-recommended">Connect SpeedHumanizer</a> and our model does the rewriting, with AI scores before and after. Without it, Claude or Codex edits the text itself.</p>
+<h3>Claude Code</h3>
+<pre class="cmd" tabindex="0">npx skills add speedhumanizer/humanizer-skill -g -a claude-code</pre>
+<h3>Codex</h3>
+<pre class="cmd" tabindex="0">npx skills add speedhumanizer/humanizer-skill -g -a codex</pre>
+<h3>Claude on the web or desktop</h3>
+<p><a href="https://speedhumanizer.ai/humanizer-skill">Download the ZIP</a> and upload it under Customize → Skills.</p>
+
+<h2>Example</h2>
+<p>Claude rewrote this ChatGPT draft by hand with the skill, without our model.</p>
+<p class="score">Before: 78% AI</p>
+<blockquote>Planning content early helps companies communicate more effectively, stay consistent, and make the most of their marketing efforts. By developing a clear content strategy in advance, teams have more time to research topics, understand their audience, and create high-quality materials that support business goals. Early planning also reduces last-minute pressure, improves collaboration, and ensures content is published at the right time. Rather than reacting to deadlines, companies can take a more thoughtful approach, maintain a steady online presence, and build stronger relationships with their customers over time.</blockquote>
+<p class="score">After: 0% AI</p>
+<blockquote>Companies get more out of their marketing when they plan content early. With a clear strategy in place, the team has time to research topics, get to know its audience and make good material that supports the business goals. There&#x27;s less of a last-minute rush. People work together better, and content goes out when it&#x27;s supposed to. A company that isn&#x27;t always reacting to the next deadline can put more thought into what it says. It can also keep its message consistent and publish steadily online, and over time that builds stronger relationships with customers.</blockquote>
+<p>We make the detector that gave these scores, and this was one of the best results. Across eight drafts the average went from 90% to 29%. <a href="https://speedhumanizer.ai/blog/best-claude-humanizer-skill">See every result</a>, or <a href="https://speedhumanizer.ai/ai-detector">check your own text</a> for free.</p>
+
+<h2>Questions</h2>
+<h3>Can I upload a skill to ChatGPT?</h3><p>If you have a ChatGPT Business, Enterprise, Healthcare or Edu account and your workspace allows it, yes. Open Plugins, go to the Skills tab, choose Add, then Upload from your computer. On Free, Go, Plus and Pro, copy the text above instead.</p><h3>Is it free?</h3><p>Yes. The instructions and the skill are free and open source under the MIT license.</p><h3>Will it pass an AI detector?</h3><p>Nobody can promise that. Detectors disagree with each other and change often. Read the rewrite, compare it with your draft, and follow the AI rules where you study or work.</p><h3>Can I change the rules?</h3><p>Yes, it&#x27;s plain text. Delete the lines you don&#x27;t like and add your own. A sample of your own writing helps more than any rule.</p>
+</main>
+<footer>Made by <a href="https://speedhumanizer.ai">SpeedHumanizer</a>. <a href="https://github.com/speedhumanizer/humanizer-skill">Source on GitHub</a>, MIT license.</footer>
+<script>
+const b=document.getElementById("copy"),t=document.getElementById("text");
+b.addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(t.textContent);b.textContent="Copied"}
+  catch{const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected, now press Ctrl or ⌘ + C"}
+  setTimeout(()=>b.textContent="Copy for ChatGPT",2500)});
+</script>
+</body>
+</html>

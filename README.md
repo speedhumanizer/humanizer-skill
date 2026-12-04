@@ -1,6 +1,6 @@
-# Humanizer Skill for Claude, Claude Code and Codex
+# Humanizer Skill for Claude, ChatGPT and Codex
 
-A free humanizer skill that rewrites AI-sounding text so it reads like a person wrote it. It keeps your facts, works without an account, and can show an AI score before and after.
+A free humanizer skill that rewrites AI-sounding text so it reads like a person wrote it. Connect SpeedHumanizer and our own model does the rewriting, with the AI score before and after. Without an account, Claude or Codex edits the text itself.
 
 **Before** (written by ChatGPT, 82% AI):
 
@@ -32,9 +32,30 @@ npx skills add speedhumanizer/humanizer-skill -g -a codex
 2. In Settings → Capabilities, check that code execution is on.
 3. Open Customize → Skills, click **+**, choose **Create skill**, then **Upload a skill**.
 
+### ChatGPT
+
+On a personal plan, paste your draft into the [ChatGPT humanizer](https://speedhumanizer.ai/chatgpt-humanizer) to use our model. To edit inside ChatGPT, copy [`chatgpt.md`](chatgpt.md) into a project's instructions, your custom instructions or a new chat. Business, Enterprise, Healthcare and Edu workspaces can also upload the skill itself, if their admin allows it.
+
 ### Other agents
 
 Copy [`skills/speedhumanizer`](skills/speedhumanizer) into your agent's skills folder.
+
+## Connect SpeedHumanizer (recommended)
+
+Connect [SpeedHumanizer](https://speedhumanizer.ai) and the skill will:
+
+- rewrite text with SpeedHumanizer's own model, which gave the lowest AI scores in [our test](https://speedhumanizer.ai/blog/best-claude-humanizer-skill)
+- check the AI score of each paragraph, free
+- flag any number that changed in the rewrite
+- rewrite a Word file and keep its formatting
+
+In Claude Code, add the MCP server, then run `/mcp` to sign in with your browser:
+
+```bash
+claude mcp add --transport http speedhumanizer https://speedhumanizer.ai/mcp
+```
+
+In the Claude apps, open Settings → Connectors → Add custom connector and paste `https://speedhumanizer.ai/mcp`. In Codex and other agents, set `SPEEDHUMANIZER_API_KEY` to a [free API key](https://speedhumanizer.ai/ai-humanizer-api). New accounts include free words. When connected, the text you humanize or check is sent to speedhumanizer.ai. The MCP server's source is in [speedhumanizer/speedhumanizer](https://github.com/speedhumanizer/speedhumanizer).
 
 ## Use
 
@@ -60,23 +81,6 @@ Does this sound like AI? Fix the parts that do. [your text]
 - Chatbot openers and closing summaries
 
 It is told never to add facts, quotes or sources you didn't provide. The full instructions are in [`SKILL.md`](skills/speedhumanizer/SKILL.md).
-
-## Optional: AI scores and Word files
-
-The skill works on its own. Connect [SpeedHumanizer](https://speedhumanizer.ai) and it can also:
-
-- check the AI score of each paragraph, free
-- rewrite text with SpeedHumanizer's own model
-- flag any number that changed in the rewrite
-- rewrite a Word file and keep its formatting
-
-Add the MCP server, then run `/mcp` in Claude Code to sign in with your browser:
-
-```bash
-claude mcp add --transport http speedhumanizer https://speedhumanizer.ai/mcp
-```
-
-Or set `SPEEDHUMANIZER_API_KEY` to a [free API key](https://speedhumanizer.ai/ai-humanizer-api). New accounts include free words. The MCP server's source is in [speedhumanizer/speedhumanizer](https://github.com/speedhumanizer/speedhumanizer).
 
 ## FAQ
 
