@@ -1,0 +1,16 @@
+{
+  "name": "speedhumanizer",
+  "description": "The SpeedHumanizer plugin for Claude Code",
+  "owner": {
+    "name": "SpeedHumanizer",
+    "email": "support@speedhumanizer.ai"
+  },
+  "plugins": [
+    {
+      "name": "speedhumanizer",
+      "source": "./",
+      "description": "Rewrite AI-sounding text so it reads naturally and check it with an AI detector.",
+      "category": "productivity"
+    }
+  ]
+}

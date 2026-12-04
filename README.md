@@ -10,11 +10,19 @@ A free humanizer skill that rewrites AI-sounding text so it reads like a person 
 
 > If you run a small business, reply to your online reviews. It shows customers that you read what they write and care how they were treated. Thank the people who leave good reviews and they're more likely to stay loyal. A bad review is a chance to put the problem right and improve your service. Your replies aren't only for the reviewer, either. Potential customers read them too, and a thoughtful answer tells them you're attentive and professional. That can affect whether they buy from you. Keep it up and you'll build a better reputation, which brings in new customers and helps the business grow over time.
 
-Scored with the [SpeedHumanizer AI detector](https://speedhumanizer.ai/ai-detector), which we also make. This was one of the best results: across eight drafts, the average went from 90% to 29%. See [how it compares with three other humanizer skills](https://speedhumanizer.ai/blog/best-claude-humanizer-skill).
+Scored with the [SpeedHumanizer AI detector](https://speedhumanizer.ai/ai-detector), which we also make. This was one of the best results: across eight drafts, the average went from 90% to 29%. See [how it compares with three other humanizer skills](https://speedhumanizer.ai/blog/best-claude-humanizer-skill), or [download the test data](data).
 
 ## Install
 
 ### Claude Code
+
+Install the plugin, which includes the skill and the SpeedHumanizer connection:
+
+```text
+/plugin install speedhumanizer --marketplace speedhumanizer/humanizer-skill
+```
+
+Then run `/mcp` to sign in. To install only the skill:
 
 ```bash
 npx skills add speedhumanizer/humanizer-skill -g -a claude-code
@@ -49,7 +57,7 @@ Connect [SpeedHumanizer](https://speedhumanizer.ai) and the skill will:
 - flag any number that changed in the rewrite
 - rewrite a Word file and keep its formatting
 
-In Claude Code, add the MCP server, then run `/mcp` to sign in with your browser:
+The Claude Code plugin already includes the connection. If you installed only the skill, add the MCP server, then run `/mcp` to sign in with your browser:
 
 ```bash
 claude mcp add --transport http speedhumanizer https://speedhumanizer.ai/mcp

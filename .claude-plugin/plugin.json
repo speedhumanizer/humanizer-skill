@@ -1,0 +1,21 @@
+{
+  "name": "speedhumanizer",
+  "version": "1.0.0",
+  "description": "Rewrite AI-sounding text so it reads naturally and check it with an AI detector. Connect a SpeedHumanizer account to use its own rewriting model, or let Claude edit by hand.",
+  "author": {
+    "name": "SpeedHumanizer",
+    "email": "support@speedhumanizer.ai",
+    "url": "https://speedhumanizer.ai"
+  },
+  "homepage": "https://speedhumanizer.ai/humanizer-skill",
+  "repository": "https://github.com/speedhumanizer/humanizer-skill",
+  "privacyPolicyUrl": "https://speedhumanizer.ai/privacy",
+  "license": "MIT",
+  "keywords": ["humanizer", "ai-detector", "writing", "editing", "mcp"],
+  "mcpServers": {
+    "speedhumanizer": {
+      "type": "http",
+      "url": "https://speedhumanizer.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+draft_id,draft_topic,version,source_url,ai_score_percent,word_count
+1,Replying to online reviews,Original ChatGPT draft,,82,104
+2,Project management software,Original ChatGPT draft,,97,104
+3,Digital transformation consulting,Original ChatGPT draft,,85,106
+4,Employee onboarding,Original ChatGPT draft,,99,102
+5,Clear writing at work,Original ChatGPT draft,,98,88
+6,Taking breaks at work,Original ChatGPT draft,,98,89
+7,Email newsletters for small shops,Original ChatGPT draft,,81,88
+8,Planning content early,Original ChatGPT draft,,78,87
+1,Replying to online reviews,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,112
+2,Project management software,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,106
+3,Digital transformation consulting,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,114
+4,Employee onboarding,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,123
+5,Clear writing at work,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,79
+6,Taking breaks at work,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,94
+7,Email newsletters for small shops,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,88
+8,Planning content early,SpeedHumanizer API on its own,https://speedhumanizer.ai/ai-humanizer-api,0,92
+1,Replying to online reviews,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,0,111
+2,Project management software,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,33,107
+3,Digital transformation consulting,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,0,116
+4,Employee onboarding,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,30,120
+5,Clear writing at work,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,0,87
+6,Taking breaks at work,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,26,97
+7,Email newsletters for small shops,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,32,95
+8,Planning content early,SpeedHumanizer skill with API,https://github.com/speedhumanizer/humanizer-skill,0,103
+1,Replying to online reviews,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,32,85
+2,Project management software,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,30,77
+3,Digital transformation consulting,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,0,105
+4,Employee onboarding,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,22,83
+5,Clear writing at work,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,25,99
+6,Taking breaks at work,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,60,65
+7,Email newsletters for small shops,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,0,86
+8,Planning content early,Aboudjem/humanizer-skill,https://github.com/Aboudjem/humanizer-skill,18,91
+1,Replying to online reviews,stop-slop,https://github.com/hardikpandya/stop-slop,0,82
+2,Project management software,stop-slop,https://github.com/hardikpandya/stop-slop,37,70
+3,Digital transformation consulting,stop-slop,https://github.com/hardikpandya/stop-slop,0,77
+4,Employee onboarding,stop-slop,https://github.com/hardikpandya/stop-slop,54,86
+5,Clear writing at work,stop-slop,https://github.com/hardikpandya/stop-slop,35,76
+6,Taking breaks at work,stop-slop,https://github.com/hardikpandya/stop-slop,37,78
+7,Email newsletters for small shops,stop-slop,https://github.com/hardikpandya/stop-slop,0,99
+8,Planning content early,stop-slop,https://github.com/hardikpandya/stop-slop,37,70
+1,Replying to online reviews,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,0,107
+2,Project management software,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,32,82
+3,Digital transformation consulting,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,43,116
+4,Employee onboarding,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,36,85
+5,Clear writing at work,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,42,91
+6,Taking breaks at work,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,48,96
+7,Email newsletters for small shops,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,33,110
+8,Planning content early,"SpeedHumanizer skill, Claude only",https://github.com/speedhumanizer/humanizer-skill,0,95
+1,Replying to online reviews,Plain prompt,,34,111
+2,Project management software,Plain prompt,,48,95
+3,Digital transformation consulting,Plain prompt,,36,111
+4,Employee onboarding,Plain prompt,,46,113
+5,Clear writing at work,Plain prompt,,35,91
+6,Taking breaks at work,Plain prompt,,34,87
+7,Email newsletters for small shops,Plain prompt,,0,113
+8,Planning content early,Plain prompt,,0,97
+1,Replying to online reviews,blader/humanizer,https://github.com/blader/humanizer,46,76
+2,Project management software,blader/humanizer,https://github.com/blader/humanizer,35,65
+3,Digital transformation consulting,blader/humanizer,https://github.com/blader/humanizer,0,79
+4,Employee onboarding,blader/humanizer,https://github.com/blader/humanizer,68,84
+5,Clear writing at work,blader/humanizer,https://github.com/blader/humanizer,0,64
+6,Taking breaks at work,blader/humanizer,https://github.com/blader/humanizer,51,69
+7,Email newsletters for small shops,blader/humanizer,https://github.com/blader/humanizer,31,93
+8,Planning content early,blader/humanizer,https://github.com/blader/humanizer,59,74
