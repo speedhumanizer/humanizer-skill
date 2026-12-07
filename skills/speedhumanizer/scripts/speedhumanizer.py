@@ -4,7 +4,7 @@
 Usage:
   python3 speedhumanizer.py detect   [FILE]                 # AI score per paragraph (free)
   python3 speedhumanizer.py humanize [FILE] [--mode MODE]   # MODE: humanize (default) | paraphrase
-  Add --language es|pt|fr|de|id to detect or humanize when the text is not in English.
+  Add --language es|pt|fr|de|id|ja|ko|ru|hi to detect or humanize when the text is not in English.
   python3 speedhumanizer.py job JOB_ID                      # fetch a job that was still running
   python3 speedhumanizer.py balance
 
